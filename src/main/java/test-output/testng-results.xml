@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="23" passed="18" failed="2" skipped="2">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-17T16:46:32 IST" name="BatchExecution" finished-at="2026-03-17T16:54:43 IST" duration-ms="491343">
+    <groups>
+    </groups>
+    <test started-at="2026-03-17T16:46:32 IST" name="Test" finished-at="2026-03-17T16:54:43 IST" duration-ms="491343">
+      <class name="DataProvider.DataProvider">
+        <test-method signature="reciever(java.lang.String,java.lang.String)[pri:0, instance:DataProvider.DataProvider@7770f470]" started-at="2026-03-17T16:50:27 IST" name="reciever" data-provider="demoLogin" finished-at="2026-03-17T16:50:37 IST" duration-ms="10816" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Prathamesh1@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Prathamesh]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reciever -->
+        <test-method signature="reciever(java.lang.String,java.lang.String)[pri:0, instance:DataProvider.DataProvider@7770f470]" started-at="2026-03-17T16:50:37 IST" name="reciever" data-provider="demoLogin" finished-at="2026-03-17T16:50:48 IST" duration-ms="10994" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Raju1@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Raju]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reciever -->
+        <test-method signature="reciever(java.lang.String,java.lang.String)[pri:0, instance:DataProvider.DataProvider@7770f470]" started-at="2026-03-17T16:50:48 IST" name="reciever" data-provider="demoLogin" finished-at="2026-03-17T16:51:00 IST" duration-ms="11023" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mintu@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[mintu]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reciever -->
+      </class> <!-- DataProvider.DataProvider -->
+      <class name="Basics.TestCase1">
+        <test-method signature="main()[pri:0, instance:Basics.TestCase1@d35dea7]" started-at="2026-03-17T16:49:39 IST" name="main" finished-at="2026-03-17T16:50:27 IST" duration-ms="48135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- main -->
+      </class> <!-- Basics.TestCase1 -->
+      <class name="Basics.HybridClass">
+        <test-method signature="main()[pri:0, instance:Basics.HybridClass@139982de]" started-at="2026-03-17T16:46:33 IST" name="main" finished-at="2026-03-17T16:46:33 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- main -->
+      </class> <!-- Basics.HybridClass -->
+      <class name="HelperMethods.EnableMethod">
+        <test-method signature="mi()[pri:0, instance:HelperMethods.EnableMethod@217ed35e]" started-at="2026-03-17T16:47:41 IST" name="mi" finished-at="2026-03-17T16:48:08 IST" duration-ms="26656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mi -->
+        <test-method signature="rcb()[pri:0, instance:HelperMethods.EnableMethod@217ed35e]" started-at="2026-03-17T16:48:08 IST" name="rcb" finished-at="2026-03-17T16:48:52 IST" duration-ms="44387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rcb -->
+      </class> <!-- HelperMethods.EnableMethod -->
+      <class name="Basics.ConfigurationAnotataions">
+        <test-method is-config="true" signature="beforeSuit()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:46:32 IST" name="beforeSuit" finished-at="2026-03-17T16:46:32 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuit -->
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:46:32 IST" name="beforeTest" finished-at="2026-03-17T16:46:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="beforeclass()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:49:39 IST" name="beforeclass" finished-at="2026-03-17T16:49:39 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:49:39 IST" name="beforeMethod" finished-at="2026-03-17T16:49:39 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Test1()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:49:39 IST" name="Test1" finished-at="2026-03-17T16:49:39 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test1 -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:49:39 IST" name="afterMethod" finished-at="2026-03-17T16:49:39 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="Test2()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:49:39 IST" name="Test2" finished-at="2026-03-17T16:49:39 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test2 -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:49:39 IST" name="beforeMethod" finished-at="2026-03-17T16:49:39 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:49:39 IST" name="afterMethod" finished-at="2026-03-17T16:49:39 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:49:39 IST" name="afterClass" finished-at="2026-03-17T16:49:39 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:54:43 IST" name="afterTest" finished-at="2026-03-17T16:54:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:Basics.ConfigurationAnotataions@247bddad]" started-at="2026-03-17T16:54:43 IST" name="afterSuite" finished-at="2026-03-17T16:54:43 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- Basics.ConfigurationAnotataions -->
+      <class name="HelperMethods.DataProviderMethod">
+        <test-method signature="reciever(java.lang.String,java.lang.String)[pri:0, instance:HelperMethods.DataProviderMethod@682b2fa]" started-at="2026-03-17T16:46:33 IST" name="reciever" data-provider="demoLogin" finished-at="2026-03-17T16:46:44 IST" duration-ms="11029" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Prathamesh1@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Prathamesh]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reciever -->
+        <test-method signature="reciever(java.lang.String,java.lang.String)[pri:0, instance:HelperMethods.DataProviderMethod@682b2fa]" started-at="2026-03-17T16:46:44 IST" name="reciever" data-provider="demoLogin" finished-at="2026-03-17T16:47:10 IST" duration-ms="26197" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Raju1@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Raju]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reciever -->
+        <test-method signature="reciever(java.lang.String,java.lang.String)[pri:0, instance:HelperMethods.DataProviderMethod@682b2fa]" started-at="2026-03-17T16:47:10 IST" name="reciever" data-provider="demoLogin" finished-at="2026-03-17T16:47:41 IST" duration-ms="30396" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mintu@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[mintu]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reciever -->
+      </class> <!-- HelperMethods.DataProviderMethod -->
+      <class name="HelperMethods.TimeOutMethod">
+        <test-method signature="rcb()[pri:-1, instance:HelperMethods.TimeOutMethod@7dcf94f8]" started-at="2026-03-17T16:48:52 IST" name="rcb" finished-at="2026-03-17T16:49:17 IST" duration-ms="25526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rcb -->
+        <test-method signature="csk()[pri:0, instance:HelperMethods.TimeOutMethod@7dcf94f8]" started-at="2026-03-17T16:49:17 IST" name="csk" finished-at="2026-03-17T16:49:18 IST" duration-ms="1019" status="FAIL">
+          <exception class="org.testng.internal.thread.ThreadTimeoutException">
+            <message>
+              <![CDATA[Method HelperMethods.TimeOutMethod.csk() didn't finish within the time-out 1000]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.internal.thread.ThreadTimeoutException: Method HelperMethods.TimeOutMethod.csk() didn't finish within the time-out 1000
+at java.base/jdk.internal.misc.Unsafe.park(Native Method)
+at java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+at java.base/java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1866)
+at java.base/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3780)
+at java.base/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3725)
+at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1939)
+at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:386)
+at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
+at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:359)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:301)
+at HelperMethods.TimeOutMethod.csk(TimeOutMethod.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:11)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.internal.thread.ThreadTimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- csk -->
+        <test-method signature="mi()[pri:0, instance:HelperMethods.TimeOutMethod@7dcf94f8]" started-at="2026-03-17T16:49:18 IST" name="mi" finished-at="2026-03-17T16:49:39 IST" duration-ms="20039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mi -->
+      </class> <!-- HelperMethods.TimeOutMethod -->
+      <class name="Basics.TestNGMainMethod">
+        <test-method signature="main()[pri:0, instance:Basics.TestNGMainMethod@6a78afa0]" started-at="2026-03-17T16:46:32 IST" name="main" finished-at="2026-03-17T16:46:33 IST" duration-ms="1438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- main -->
+      </class> <!-- Basics.TestNGMainMethod -->
+      <class name="HelperMethods.PriorityMethod">
+        <test-method signature="rcb()[pri:-1, instance:HelperMethods.PriorityMethod@5e5d171f]" started-at="2026-03-17T16:51:00 IST" name="rcb" finished-at="2026-03-17T16:52:27 IST" duration-ms="87150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rcb -->
+        <test-method signature="csk()[pri:0, instance:HelperMethods.PriorityMethod@5e5d171f]" started-at="2026-03-17T16:52:27 IST" name="csk" finished-at="2026-03-17T16:54:29 IST" duration-ms="122461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- csk -->
+        <test-method signature="mi()[pri:0, instance:HelperMethods.PriorityMethod@5e5d171f]" started-at="2026-03-17T16:54:29 IST" name="mi" finished-at="2026-03-17T16:54:43 IST" duration-ms="13929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mi -->
+      </class> <!-- HelperMethods.PriorityMethod -->
+      <class name="HelperMethods.DependsOnMethods">
+        <test-method signature="createAccount()[pri:0, instance:HelperMethods.DependsOnMethods@77f1baf5]" started-at="2026-03-17T16:54:43 IST" name="createAccount" finished-at="2026-03-17T16:54:43 IST" duration-ms="35" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[account not created succsesfully ]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: account not created succsesfully 
+at org.testng.Assert.fail(Assert.java:111)
+at HelperMethods.DependsOnMethods.createAccount(DependsOnMethods.java:15)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createAccount -->
+        <test-method signature="updateAccount()[pri:0, instance:HelperMethods.DependsOnMethods@77f1baf5]" started-at="2026-03-17T16:54:43 IST" name="updateAccount" finished-at="2026-03-17T16:54:43 IST" depends-on-methods="HelperMethods.DependsOnMethods.createAccount" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method HelperMethods.DependsOnMethods.updateAccount() on instance HelperMethods.DependsOnMethods@77f1baf5 depends on not successfully finished methods 
+[HelperMethods.DependsOnMethods.createAccount() on instance HelperMethods.DependsOnMethods@77f1baf5]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method HelperMethods.DependsOnMethods.updateAccount() on instance HelperMethods.DependsOnMethods@77f1baf5 depends on not successfully finished methods 
+[HelperMethods.DependsOnMethods.createAccount() on instance HelperMethods.DependsOnMethods@77f1baf5]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateAccount -->
+        <test-method signature="deleteAccount()[pri:0, instance:HelperMethods.DependsOnMethods@77f1baf5]" started-at="2026-03-17T16:54:43 IST" name="deleteAccount" finished-at="2026-03-17T16:54:43 IST" depends-on-methods="HelperMethods.DependsOnMethods.updateAccount" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method HelperMethods.DependsOnMethods.deleteAccount() on instance HelperMethods.DependsOnMethods@77f1baf5 depends on not successfully finished methods 
+[HelperMethods.DependsOnMethods.updateAccount() on instance HelperMethods.DependsOnMethods@77f1baf5]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method HelperMethods.DependsOnMethods.deleteAccount() on instance HelperMethods.DependsOnMethods@77f1baf5 depends on not successfully finished methods 
+[HelperMethods.DependsOnMethods.updateAccount() on instance HelperMethods.DependsOnMethods@77f1baf5]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccount -->
+      </class> <!-- HelperMethods.DependsOnMethods -->
+    </test> <!-- Test -->
+  </suite> <!-- BatchExecution -->
+</testng-results>
